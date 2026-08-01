@@ -1,6 +1,6 @@
-# HireIQ — AI-Powered Recruitment Platform
+#Talentra AI — AI-Powered Recruitment & Interview Intelligence Platform
 
-HireIQ is a full-stack recruitment platform that uses Google Gemini AI to:
+Talentra AI is a full-stack recruitment platform that uses Google Gemini AI to:
 - **Parse resumes** (PDF/DOCX) and extract structured candidate data
 - **Score candidates** automatically against job requirements
 - **Generate tailored interview questions** based on skills, gaps, role, and resume projects
@@ -38,7 +38,7 @@ HireIQ is a full-stack recruitment platform that uses Google Gemini AI to:
 - **Delete Session** — remove a session with a confirmation guard
 
 ### 🧠 Project Based Questions
-- If a candidate's resume includes projects, HireIQ auto-generates **2 project-specific questions** referencing the actual project names, technologies, and outcomes
+- If a candidate's resume includes projects, Talentra AI auto-generates **2 project-specific questions** referencing the actual project names, technologies, and outcomes
 - Project questions appear **first** in the question list and under their own "Project Based" tab
 - If no projects exist in the resume, the standard **10 questions** are generated (unchanged)
 - When projects are found, the total becomes **12 questions**
