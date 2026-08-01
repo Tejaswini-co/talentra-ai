@@ -1,13 +1,16 @@
-#Talentra AI — AI-Powered Recruitment & Interview Intelligence Platform
+# 🚀 Talentra AI
+
+### AI-Powered Recruitment & Interview Intelligence Platform
 
 Talentra AI is a full-stack recruitment platform that uses Google Gemini AI to:
-- **Parse resumes** (PDF/DOCX) and extract structured candidate data
-- **Score candidates** automatically against job requirements
-- **Generate tailored interview questions** based on skills, gaps, role, and resume projects
-- **Conduct mock interviews** with live AI evaluation across 5 dimensions
-- **Produce detailed feedback reports** with per-question breakdowns
-- **Compare candidates** side-by-side across all performance dimensions
-- **Save and reuse question templates** for recurring roles
+
+- 📄 **Parse resumes** (PDF/DOCX) and extract structured candidate data.
+- 🎯 **Score candidates** automatically against job requirements.
+- 🤖 **Generate tailored interview questions** based on skills, experience gaps, job roles, and resume projects.
+- 🎤 **Conduct AI-powered mock interviews** with live evaluation across five performance dimensions.
+- 📊 **Produce detailed feedback reports** with per-question analysis and improvement suggestions.
+- 👥 **Compare candidates** side-by-side across multiple performance metrics.
+- 📁 **Save and reuse interview question templates** for recurring hiring roles.
 
 ---
 
