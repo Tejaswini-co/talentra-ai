@@ -14,6 +14,11 @@ Talentra AI is a full-stack recruitment platform that uses Google Gemini AI to:
 
 ---
 
+## 🌐 Live Demo
+
+**🚀 Try Talentra AI:** https://hire-iq-lemon.vercel.app/
+
+
 ## Tech Stack
 
 | Layer | Technology |
