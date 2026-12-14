@@ -17,7 +17,7 @@ Talentra AI is a full-stack recruitment platform that uses Google Gemini AI to:
 
 | Layer | Technology |
 |-------|-----------|
-| Frontend | React 18, TypeScript, Vite, TailwindCSS, Framer Motion |
+| Frontend | React 19, TypeScript, Vite, TailwindCSS, Framer Motion |
 | Backend | FastAPI (Python 3.9+), SQLAlchemy, Pydantic v2 |
 | Database | Supabase (PostgreSQL) |
 | AI | Google Gemini API (`gemini-flash-latest`) |
