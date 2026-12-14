@@ -49,9 +49,10 @@ def create_tables():
     startup_logger.info("=" * 60)
     startup_logger.info("HireIQ API — Startup Diagnostics")
     startup_logger.info(f"  GEMINI_MODEL     : {settings.gemini_model}")
-    startup_logger.info(f"  GEMINI_API_KEY   : {'SET (' + settings.gemini_api_key[:8] + '...)' if settings.gemini_api_key else 'MISSING ⚠️'}")
-    startup_logger.info(f"  DATABASE_URL     : {'SET' if settings.database_url else 'MISSING ⚠️'}")
-    startup_logger.info(f"  JWT_SECRET_KEY   : {'SET' if settings.jwt_secret_key else 'MISSING ⚠️'}")
+    # Never print any part of a credential into application logs.
+    startup_logger.info(f"  GEMINI_API_KEY   : {'SET' if settings.gemini_api_key else 'MISSING'}")
+    startup_logger.info(f"  DATABASE_URL     : {'SET' if settings.database_url else 'MISSING'}")
+    startup_logger.info(f"  JWT_SECRET_KEY   : {'SET' if settings.jwt_secret_key else 'MISSING'}")
     startup_logger.info(f"  FRONTEND_URL     : {settings.frontend_url}")
     startup_logger.info("=" * 60)
 
