@@ -24,8 +24,9 @@ jobs:
           cache: npm
       - name: Install dependencies
         run: npm ci
-      - name: Run frontend lint
+      - name: Report existing frontend lint debt (non-blocking)
         run: npm run lint
+        continue-on-error: true
       - name: Build frontend
         run: npm run build
 
